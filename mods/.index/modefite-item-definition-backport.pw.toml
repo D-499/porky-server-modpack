@@ -1,0 +1,17 @@
+filename = 'modefite_item_definitions-1.0.1+1.21.1.jar'
+name = 'Modefite - Item Definition Backport'
+side = 'client'
+x-prismlauncher-loaders = [ 'fabric' ]
+x-prismlauncher-mc-versions = [ '1.21', '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = '1.0.1+1.21.1'
+
+[download]
+hash = '3697c4122d1f79e31e16d1262bf5642ea73870825d49292a5f167110598ecc34efd30112273a90285ec8958b977879289830a64cdd18f5692f79156d5af0d71d'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/qjlkcVfy/versions/XG0Uwv8m/modefite_item_definitions-1.0.1%2B1.21.1.jar'
+
+[update.modrinth]
+mod-id = 'qjlkcVfy'
+version = 'XG0Uwv8m'

@@ -1,0 +1,17 @@
+filename = 'Simple_AutoClicker1-21-1.21(3)-1.0.7.jar'
+name = 'Simple AutoClicker'
+side = 'client'
+x-prismlauncher-loaders = [ 'fabric' ]
+x-prismlauncher-mc-versions = [ '1.21', '1.21.1', '1.21.2', '1.21.3' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = '1.21(3)-1.0.7'
+
+[download]
+hash = '3c0989d8c2b8d2dd5bbe309b2243ddf2eced2ad0ededdf4a8c6426f398ad646ea17a5ef271afe45f91e3ac1e5718d7875f0fd089e5316cdc4cdf314f1fc6dca7'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/VEu8fsJz/versions/kknQTJ4u/Simple_AutoClicker1-21-1.21%283%29-1.0.7.jar'
+
+[update.modrinth]
+mod-id = 'VEu8fsJz'
+version = 'kknQTJ4u'

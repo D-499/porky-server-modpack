@@ -1,0 +1,25 @@
+filename = 'Camerapture-1.10.12+mc1.21.1-fabric.jar'
+name = 'Camerapture'
+side = 'both'
+x-prismlauncher-loaders = [ 'quilt', 'fabric' ]
+x-prismlauncher-mc-versions = [ '1.21', '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = '1.10.12+mc1.21.1-fabric'
+
+[download]
+hash = 'fbe15674a3e4e545fb74f13b0288145d6b6e25199055f01cfbf5e230b0905cd1e14ebabdf8ebef6e623c87cb727f468c6cc440ecd93a34326f82b5dc16b15b5d'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/9dzLWnmZ/versions/RYOi2mzR/Camerapture-1.10.12%2Bmc1.21.1-fabric.jar'
+
+[update.modrinth]
+mod-id = '9dzLWnmZ'
+version = 'RYOi2mzR'
+
+[[x-prismlauncher-dependencies]]
+addonId = '9s6osm5g'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'P7dR8mSH'
+type = 'REQUIRED'

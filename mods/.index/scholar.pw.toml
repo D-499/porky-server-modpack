@@ -1,0 +1,17 @@
+filename = 'scholar-fabric-1.21.1-1.1.16.jar'
+name = 'Scholar'
+side = 'both'
+x-prismlauncher-loaders = [ 'fabric' ]
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = '1.1.16'
+
+[download]
+hash = '18ee62b5bba3ec6b3d7edd194dd84e0efe1bb771900d6bf5a037dd20689e2007cbe400461eb0c4dec20db661aadb138e86c96de76d2e09ca72fbb4d7371c01a3'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/fX4dIQCo/versions/vlbNrseC/scholar-fabric-1.21.1-1.1.16.jar'
+
+[update.modrinth]
+mod-id = 'fX4dIQCo'
+version = 'vlbNrseC'

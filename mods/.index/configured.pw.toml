@@ -1,0 +1,17 @@
+filename = 'configured-fabric-1.21.1-2.6.3.jar'
+name = 'Configured'
+side = 'both'
+x-prismlauncher-loaders = [ 'fabric' ]
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = 'Configured 2.6.3'
+
+[download]
+hash = '7d1f43eb143c528e2431d8dcaf2e3007837ddf08'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 7276575
+project-id = 457570

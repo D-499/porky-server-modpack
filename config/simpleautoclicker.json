@@ -1,0 +1,25 @@
+{
+  "globalEnabled": false,
+  "entries": [
+    {
+      "name": "Attack",
+      "action": "ATTACK",
+      "intervalTicks": 20,
+      "enabled": true,
+      "useDurationTicks": 1,
+      "spamMode": false,
+      "cooldownMode": false,
+      "onlyEntityMode": false
+    },
+    {
+      "name": "Walk Forwards",
+      "action": "FORWARD",
+      "intervalTicks": 0,
+      "enabled": false,
+      "useDurationTicks": 100,
+      "spamMode": false,
+      "cooldownMode": false,
+      "onlyEntityMode": false
+    }
+  ]
+}

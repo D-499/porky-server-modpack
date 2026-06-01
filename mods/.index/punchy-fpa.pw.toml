@@ -1,0 +1,18 @@
+filename = 'punchy-2.5.5b-fabric-1.21.1.jar'
+name = 'Punchy!'
+side = 'client'
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'fabric' ]
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = '2.5.5b'
+
+[download]
+hash = '96c2f911082ffe6702ab5297ff47a85de8c32850f6d40cf4949f2dfe68d377197825b5b068c5126b293f84cebbdb0e327054158171d5eb55f6ff2c3671977118'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/8aoMKplv/versions/oyLczCqZ/punchy-2.5.5b-fabric-1.21.1.jar'
+
+[update.modrinth]
+mod-id = '8aoMKplv'
+version = 'oyLczCqZ'

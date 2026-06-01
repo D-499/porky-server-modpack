@@ -1,0 +1,17 @@
+filename = 'veinminer-enchant-2.10.1+1.21.1.jar'
+name = 'Veinminer Enchantment'
+side = 'both'
+x-prismlauncher-loaders = [ 'neoforge', 'quilt', 'fabric' ]
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'beta'
+x-prismlauncher-version-number = '2.10.1'
+
+[download]
+hash = '030745d757901c7ea7696482cd31b9742743839ef874aa1e729af32378baa31fe27629157c1c32719cb2700093688853bb14102bf57a38bde8b41cb64d74480f'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/4sP0LXxp/versions/Oe2vcObw/veinminer-enchant-2.10.1%2B1.21.1.jar'
+
+[update.modrinth]
+mod-id = '4sP0LXxp'
+version = 'Oe2vcObw'

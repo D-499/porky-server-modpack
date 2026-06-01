@@ -1,0 +1,17 @@
+filename = 'entityplayercompat-fabric-1.21.1-1.3.5.jar'
+name = 'Entity Player Compat'
+side = 'client'
+x-prismlauncher-loaders = [ 'fabric' ]
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = 'entityplayercompat-fabric-1.2.1.jar'
+
+[download]
+hash = 'e45f73430dfb684847a5954a62dc985c812682fa'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 8117397
+project-id = 1497436

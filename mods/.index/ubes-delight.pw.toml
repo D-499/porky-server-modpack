@@ -1,0 +1,45 @@
+filename = 'ubesdelight-fabric-1.21.1-0.4.13-3.0.0+refab.jar'
+name = "Ube's Delight"
+side = 'both'
+x-prismlauncher-loaders = [ 'quilt', 'fabric' ]
+x-prismlauncher-mc-versions = [ '1.21', '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = 'fabric-1.21.1-0.4.13-3.0.0+refab'
+
+[download]
+hash = 'cb62b129638119e03458cb0c8dd1c7b57fe349f9d08cc83512f1b342c0155883cd5903c3d4a549bdcf1ec2573f78999e8c04d01162994e2eff62bd4b2d160df0'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/PYjpoAys/versions/iDizWwTL/ubesdelight-fabric-1.21.1-0.4.13-3.0.0%2Brefab.jar'
+
+[update.modrinth]
+mod-id = 'PYjpoAys'
+version = 'iDizWwTL'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'fRiHVvU7'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'nfn13YXA'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'u6dRKJwZ'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'P7dR8mSH'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'codAaoxh'
+type = 'EMBEDDED'
+
+[[x-prismlauncher-dependencies]]
+addonId = '7vxePowz'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'mOgUt4GM'
+type = 'OPTIONAL'

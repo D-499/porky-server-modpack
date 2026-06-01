@@ -1,0 +1,13 @@
+name = "Porky Server Modpack"
+author = "tunamayo"
+version = "2.0.0"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "08e9d35c80f3026a28aa9fbd11ccb1608e3dda4afd3cd21165e029df09de83c4"
+
+[versions]
+fabric = "0.19.2"
+minecraft = "1.21.1"
